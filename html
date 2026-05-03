@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Legends</title>
+    <link rel="icon" type="image/webp" href="Icône_onglet_page_principale.webp" >
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style_de_la_page_questionnaire.css">
+</head>
+<body>
+    <button id="Retour_à_la_page_principale">Retour à la page d'accueil</button>
+    <div class="Formulaire_d_inscription">
+    <h3>Nouveau Guerrier</h3>
+    <form action="db_traitement.php" methode = "GET">
+        
+        <label for ="pseudo">Pseudo</label>
+        <input type="text" id="pseudo" name="pseudo" placeholder="Exemple : Vegeta" required>
+
+        <label for = "age">Âge</label>
+        <input type="number" id="age" name="age" placeholder="Exemple : 25" required>
+
+        <label for = "mail">Email</label>
+        <input type="email" id="mail" name="mail" placeholder="Exemple : Majin@vegeta.com" required>
+
+        <label for = "espece" id="espece" name = "espece"> Espèce:</label>
+        <select id="espece" name = "espece">
+            <option value="saiyan">Saiyan</option>
+            <option value="majin">Majin</option>
+            <option value="namek">Namek</option>
+            <option value="cyborg">Cyborg</option>
+        </select>
+        
+
+        <button id="Valider_le_questionnaire">VALIDER</button>
+    </div>
+    </div>
+    <script src="Code_java_script_page_questionnaire.js"></script>
+</body>
+</html>
