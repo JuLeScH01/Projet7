@@ -41,7 +41,7 @@
 
             if (!ctype_digit($age)) {
                 echo '<script>
-                alert("age non validesssssssss");
+                alert("age non conventionnel");
                 window.location.replace("Projet_7.html");
                 </script>';
                 exit();
@@ -53,6 +53,7 @@
 
                     echo "<h2 id='Titre-bravo'>Bravo $pseudo !</h2>";
                     echo "<p>Votre premier personnage de type <strong>$espece</strong> est en cours de chargement...</p>";
+                    
                 }
                 
 
